@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: PixelOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Override upstream vendor/lineage preset (#63a3ad) so first boot defaults to dynamic home_wallpaper colors -->
+    <string-array name="theming_defaults" translatable="false">
+        <item>*|TONAL_SPOT|home_wallpaper</item>
+    </string-array>
+</resources>

@@ -21,10 +21,11 @@ PRODUCT_MODEL := PLQ110
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
-# Online Virtual A/B OTA (net.pixelos.ota)
+# Online Virtual A/B OTA (net.pixelos.ota) & dynamic wallpaper theming default
 PRODUCT_PACKAGES += \
     Updater \
-    PixelOSUpdaterOverlayKtm
+    PixelOSUpdaterOverlayKtm \
+    PixelOSThemingDefaultsOverlayKtm
 
 PRODUCT_COPY_FILES += \
     vendor/custom/config/permissions/privapp-permissions-custom.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-custom.xml
