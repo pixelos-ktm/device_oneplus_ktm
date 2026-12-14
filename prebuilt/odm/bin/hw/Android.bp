@@ -1,0 +1,37 @@
+//
+// SPDX-FileCopyrightText: OnePlus / OPLUS
+// SPDX-License-Identifier: Proprietary
+//
+// Prebuilt OPLUS UFCS authentication daemon extracted from stock OnePlus Ace 6 (PLQ110) ColorOS 16 odm.img.
+// Required by odm/etc/init/vendor.oplus.hardware.charger-V11-service.rc so /dev/ufcs_dev initializes
+// at boot (prevents 200s CPA_REQ_LOCK fast-charge lockout and >50m UFCS 33W charger downgrade).
+//
+
+cc_prebuilt_binary {
+    name: "ufcsd",
+    owner: "oneplus",
+    target: {
+        android_arm64: {
+            srcs: [
+                "ufcsd",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libbase",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    device_specific: true,
+}
