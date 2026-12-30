@@ -31,9 +31,7 @@ PRODUCT_COPY_FILES += \
     vendor/custom/config/permissions/privapp-permissions-custom.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-custom.xml
 
 PRODUCT_PRODUCT_PROPERTIES += \
-    net.pixelos.build_type=unofficial \
-    remote_provisioning.enable_rkpd=true \
-    remote_provisioning.hostname=remoteprovisioning.googleapis.com
+    net.pixelos.build_type=unofficial
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="qssi-user 16 BP2A.250605.015 1785914195466 release-keys" \
