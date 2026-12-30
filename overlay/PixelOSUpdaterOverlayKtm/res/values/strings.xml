@@ -7,6 +7,6 @@
     <!-- Placeholders: {branch} is net.pixelos.version; {device} is ro.custom.device. -->
     <string name="updater_server_url" translatable="false">https://raw.githubusercontent.com/pixelos-ktm/ota-info/main/{device}.json</string>
     <string name="changelog_url" translatable="false">https://raw.githubusercontent.com/pixelos-ktm/ota-info/main/changelogs/{device}.md</string>
-    <string name="header_download_url" translatable="false">sourceforge.net/projects/pixelos-ktm</string>
+    <string name="header_download_url" translatable="false">pixelos.929652.xyz</string>
     <string name="report_issue_url" translatable="false">https://github.com/pixelos-ktm/pixelos_ktm_manifest/issues</string>
 </resources>
